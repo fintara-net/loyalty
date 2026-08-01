@@ -5,6 +5,7 @@
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/Domain/obj/Debug/net10.0/Domain.AssemblyInfoInputs.cache
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/Domain/obj/Debug/net10.0/Domain.AssemblyInfo.cs
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/Domain/obj/Debug/net10.0/Domain.csproj.CoreCompileInputs.cache
+/Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/Domain/obj/Debug/net10.0/Domain.sourcelink.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/Domain/obj/Debug/net10.0/Domain.dll
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/Domain/obj/Debug/net10.0/refint/Domain.dll
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/Domain/obj/Debug/net10.0/Domain.pdb

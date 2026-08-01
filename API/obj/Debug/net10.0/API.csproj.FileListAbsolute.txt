@@ -6,16 +6,13 @@
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/bin/Debug/net10.0/API.runtimeconfig.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/bin/Debug/net10.0/API.dll
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/bin/Debug/net10.0/API.pdb
-/Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/bin/Debug/net10.0/Microsoft.AspNetCore.OpenApi.dll
-/Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/bin/Debug/net10.0/Microsoft.OpenApi.dll
-/Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.csproj.AssemblyReference.cache
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/rpswa.dswa.cache.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.GeneratedMSBuildEditorConfig.editorconfig
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.AssemblyInfoInputs.cache
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.AssemblyInfo.cs
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.csproj.CoreCompileInputs.cache
-/Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.MvcApplicationPartsAssemblyInfo.cs
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.MvcApplicationPartsAssemblyInfo.cache
+/Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.sourcelink.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/rjimswa.dswa.cache.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
@@ -25,7 +22,6 @@
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/staticwebassets.development.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/staticwebassets.build.endpoints.json
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/swae.build.ex.cache
-/Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.csproj.Up2Date
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.dll
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/refint/API.dll
 /Users/siris/Documents/FINTARA/PROJECTS/Rara.Loyalty/API/obj/Debug/net10.0/API.pdb
