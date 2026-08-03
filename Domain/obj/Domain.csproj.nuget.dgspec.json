@@ -45,7 +45,10 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "centralPackageVersions": {
-            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "10.0.10"
+            "Microsoft.AspNetCore.Authorization": "10.0.10",
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "10.0.10",
+            "Microsoft.EntityFrameworkCore": "10.0.10",
+            "System.IdentityModel.Tokens.Jwt": "8.22.0"
           },
           "imports": [
             "net461",

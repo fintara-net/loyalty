@@ -1,5 +1,7 @@
 namespace Rara.Loyalty.Application.Permissions;
 
+using System.Reflection;
+
 public static class Permission
 {
     public static class Branches
