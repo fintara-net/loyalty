@@ -1,4 +1,4 @@
-namespace Rara.Loyalty.Application.Auth;
+namespace Rara.Loyalty.Application.DTOs.Auth;
 
 public record LoginRequest(string Email, string Password, string? TenantSlug = null);
 
@@ -11,7 +11,7 @@ public record RegisterRequest(
     Guid? BranchId
 );
 
-public record LoginResponse(
+public record AuthResponse_Old(
     string AccessToken,
     string RefreshToken,
     DateTime AccessTokenExpiresAtUtc,
@@ -19,4 +19,14 @@ public record LoginResponse(
     Guid TenantId,
     Guid? BranchId,
     IReadOnlyList<string> Roles
+);
+
+public record RefreshRequest(string RefreshToken);
+
+public record AuthResponse(
+    string AccessToken,
+    string RefreshToken,
+    DateTimeOffset ExpiresAt,
+    Guid UserId,
+    Guid TenantId
 );

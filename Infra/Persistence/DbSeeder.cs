@@ -6,7 +6,7 @@ using Rara.Loyalty.Infra.Identity;
 
 namespace Rara.Loyalty.Infra.Persistence;
 
-public static class DbSeeder
+public static class DbInitializer
 {
     public static async Task SeedAsync(ApplicationDbContext db, UserManager<ApplicationUser> users)
     {
@@ -18,8 +18,11 @@ public static class DbSeeder
         var tenant = new Tenant
         {
             Id = Guid.NewGuid(),
-            Name = "Demo Tenant",
-            Code = "DEMO"
+            Name = "SUPER",
+            ContactPersonName = "SUPER",
+            ContactPersonMobile = "1234567890",
+            ContactPersonEmail = "admin@fintara.net",
+            Code = "SUPER"
         };
 
         var branch = new Branch
@@ -27,7 +30,8 @@ public static class DbSeeder
             Id = Guid.NewGuid(),
             TenantId = tenant.Id,
             Name = "Head Office",
-            Code = "HQ"
+            Code = "HQ",
+            Address = "Default"
         };
 
         db.Tenants.Add(tenant);
@@ -92,7 +96,8 @@ public static class DbSeeder
             UserName = "admin@example.com",
             Email = "admin@example.com",
             EmailConfirmed = true,
-            FullName = "System Administrator"
+            FirstName = "System",
+            LastName = "Administrator"
         };
 
         var result = await users.CreateAsync(user, "Admin@12345");

@@ -1,4 +1,4 @@
-namespace Rara.Loyalty.Application.Roles;
+namespace Rara.Loyalty.Application.DTOs.Roles;
 
 public record RoleDto(Guid Id, string Name, string? Description, IReadOnlyList<string> Permissions);
 
